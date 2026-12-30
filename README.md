@@ -1,6 +1,6 @@
 # ChronikVoice (Deutsch — Freunde-Edition v1.0.0)
 
-**Entwickelt von:** Oliver (Ingame: **Tangal**)
+**Entwickelt von:** Oliver (Ingame: **Tangal**) — aktuell ein Ein-Mann-Hobbyprojekt; weitere vertonte Quests & Dialoge kommen nach und nach dazu (dauert einfach nur etwas).
 
 **Download-Webseite:** https://oliver31121986.github.io/chronikvoice/
 
