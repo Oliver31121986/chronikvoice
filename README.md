@@ -20,7 +20,7 @@
 - **2.330 deutsche `.ogg`-Sprachdateien** komplett offline im Paket
 - **67 kuratierte Stimmen** mit automatischer Volk- & Geschlechtszuordnung für NPCs
 - **Quests, Bücher, Briefe & NPC-Dialoge** per Play-Button direkt im Spiel vorlesen lassen
-- **Weltkarten-Seitenpanel** mit 12 handgemalten Gebiets-Bannern, Untertiteln, Pause/Weiter, Chronik-Browser, Mini-Player & Minimap-Button
+- **Weltkarten-Seitenpanel** mit 12 KI-generierten Gebiets-Bannern, Untertiteln, Pause/Weiter, Chronik-Browser, Mini-Player & Minimap-Button
 - **Reines Lua + `.ogg` + `.tga`** — läuft auf Windows & Linux ohne externe Programme
 - **KI-Transparenz:** Alle deutschen Stimmen wurden mit **Google KI (Gemini TTS)** erstellt (keine geklonten Stimmen realer Sprecher). Das Addon selbst wird ebenfalls mit **KI-Unterstützung** entwickelt und weiter ausgebaut.
 
