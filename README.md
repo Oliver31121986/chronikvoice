@@ -1,5 +1,7 @@
 # ChronikVoice (Deutsch — Freunde-Edition v1.0.0)
 
+**Entwickelt von:** Oliver (Ingame: **Tangal**)
+
 **Download-Webseite:** https://oliver31121986.github.io/chronikvoice/
 
 **Direkt-Download (v1.0.0, 414 MB):**  
