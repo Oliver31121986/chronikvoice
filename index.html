@@ -204,6 +204,33 @@
       border-color: var(--gold);
     }
 
+    details.sha-help {
+      margin-top: 0.7rem;
+      text-align: left;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    details.sha-help summary {
+      cursor: pointer;
+      color: var(--gold-bright);
+      font-weight: 600;
+      user-select: none;
+    }
+
+    details.sha-help .sha-help-body {
+      margin-top: 0.6rem;
+      padding: 0.8rem 0.95rem;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      line-height: 1.55;
+    }
+
+    details.sha-help p+p {
+      margin-top: 0.45rem;
+    }
+
     section {
       margin-bottom: 2.6rem;
     }
@@ -390,6 +417,24 @@
               id="sha-val">5a9f656f1cf6a237bafcc4516ba74c1f1edc507d37699fa90bea8ee4ccd03558</span></span>
           <button class="btn-copy" onclick="copyText('sha-val', this)">Kopieren</button>
         </div>
+        <details class="sha-help">
+          <summary>Was ist SHA-256 und wie prüfe ich die Datei? (optional)</summary>
+          <div class="sha-help-body">
+            <p>
+              Der <strong>SHA-256-Code</strong> ist der eindeutige digitale Fingerabdruck dieser ZIP-Datei.
+              Damit kannst du nach dem Download prüfen, ob die Datei vollständig, unbeschädigt und unverändert ist.
+            </p>
+            <p>
+              <strong>Windows (PowerShell im Downloads-Ordner):</strong><br />
+              <code>Get-FileHash .\ChronikVoice-Freunde-DE-v1.0.0.zip -Algorithm SHA256</code>
+            </p>
+            <p>
+              <strong>Linux / macOS (Terminal):</strong><br />
+              <code>sha256sum ChronikVoice-Freunde-DE-v1.0.0.zip</code>
+            </p>
+            <p>Stimmt der angezeigte Code Zeichen für Zeichen mit dem obigen Wert überein, ist die Datei zu 100 % echt und fehlerfrei.</p>
+          </div>
+        </details>
       </div>
     </header>
 
