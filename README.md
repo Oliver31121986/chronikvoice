@@ -20,6 +20,7 @@
 - **Quests, Bücher, Briefe & NPC-Dialoge** per Play-Button direkt im Spiel vorlesen lassen
 - **Weltkarten-Seitenpanel** mit 12 handgemalten Gebiets-Bannern, Untertiteln, Pause/Weiter, Chronik-Browser, Mini-Player & Minimap-Button
 - **Reines Lua + `.ogg` + `.tga`** — läuft auf Windows & Linux ohne externe Programme
+- **KI-Transparenz:** Alle deutschen Stimmen wurden mit **Google KI (Gemini TTS)** erstellt (keine geklonten Stimmen realer Sprecher). Das Addon selbst wird ebenfalls mit **KI-Unterstützung** entwickelt und weiter ausgebaut.
 
 ---
 
@@ -43,3 +44,4 @@
 ```text
 5a9f656f1cf6a237bafcc4516ba74c1f1edc507d37699fa90bea8ee4ccd03558  ChronikVoice-Freunde-DE-v1.0.0.zip
 ```
+
